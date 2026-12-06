@@ -1,16 +1,13 @@
 <h1 align="center">سلام 👋, من محمد مهدی عباسیان هستم</h1>
-<h3 align="center">برنامه‌نویس وب با تمرکز روی بک‌اند، در حال یادگیری عمیق‌تر لاراول و مفاهیم معماری نرم‌افزار و SaaS.</h3>
+<h3> توسعه‌دهنده بک‌اند خودآموخته | PHP و Laravel </h3>
 
-- 🔭 فعلاً روی توسعه یک پروژه پلنر تحت وب کار می‌کنم و دارم بیشتر وارد دنیای معماری نرم‌افزار، سیستم‌های ماژولار و طراحی بک‌اند تمیز میشم.
+- من یک توسعه‌دهنده خودآموخته هستم که روی توسعه بک‌اند و ساخت برنامه‌های کاربردی تحت وب تمرکز دارم.
+- به حل مسائل، یادگیری مبانی مهندسی نرم‌افزار و تبدیل ایده‌ها به نرم‌افزارهای کاربردی علاقه‌مندم.
 
-🌱 در حال یادگیری و بهتر فهمیدن:
-
-- معماری لاراول
-- سیستم‌های ماژولار
-- مفاهیم SaaS
-- طراحی تمیز و اصولی بک‌اند
-
-- 📫 چطور با من تماس بگیرد
+🔭 در حال توسعه پروژه‌های مبتنی بر Laravel هستم.
+🌱 در حال یادگیری مهندسی نرم‌افزار و معماری بک‌اند هستم.
+💻 علاقه‌مند به PHP، Laravel، MySQL و REST API.
+🎯 متمرکز بر نوشتن کد تمیز و قابل نگهداری.
 **prodi.coder@gmail.com**
 
 <h3 align="left">راه های ارتباطی من:</h3>
@@ -26,11 +23,16 @@
 ---
 
 <h1 align="center">Hi 👋, I'm Mohammad Mehdi</h1>
-<h3 align="center">Backend-focused web developer currently learning Laravel architecture and SaaS concepts.</h3>
+<h3 align="center">Self-Taught Backend Developer | PHP & Laravel</h3>
 
-- 🔭 Currently working on a planner web application and exploring software architecture, modular systems, and SaaS concepts. **Planer**
+I'm a self-taught developer focused on backend development and building real-world web applications.
+I enjoy solving problems, learning software engineering fundamentals, and turning ideas into practical software.
 
-- 🌱 I’m currently learning **-Laravel Architecture -Modular Systems -SaaS Concepts -Clean Backend Design**
+🔭 Currently working on Laravel projects.
+🌱 Learning software engineering and backend architecture.
+💻 Interested in PHP, Laravel, MySQL, and REST APIs.
+🎯 Focused on writing clean, maintainable code.
+📍 Based in Iran.
 
 - 📫 How to reach me **prodi.coder@gmail.com**
 
